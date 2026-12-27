@@ -74,16 +74,16 @@ const PublicHome = () => {
               <div className="rounded-[2.25rem] border border-white/70 bg-white/70 backdrop-blur-xl p-6 sm:p-8 shadow-2xl shadow-[#143d22]/10">
                 <div className="space-y-5">
                   <h1
-                    className="text-6xl sm:text-7xl lg:text-[5.5rem] font-extrabold text-[#143d22] leading-[0.9] tracking-tight max-w-4xl"
+                    className="text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold text-[#143d22] leading-[1.08] tracking-tight max-w-4xl"
                     style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
                   >
-                    <span className="block text-sm sm:text-base uppercase tracking-[0.4em] text-[#c59218] mb-4">
+                    <span className="block text-sm uppercase tracking-[0.35em] text-[#c59218] mb-3">
                       Welcome to
                     </span>
                     <span className="block">MUTHUMUNI AYURVEDA</span>
                     <span className="block text-[#c59218] mt-2">SUWA MADURA</span>
                   </h1>
-                  <p className="max-w-2xl text-base sm:text-lg text-slate-600 leading-8">
+                  <p className="max-w-2xl text-lg sm:text-xl text-slate-600 leading-8 sm:leading-9">
                     Muthumuni Ayurveda Suwa Madura is your calm starting point for authentic Ayurvedic care, specialist
                     consultations, and easy appointment booking. We bring physical channeling, online counseling, and
                     patient care together in one trusted place.

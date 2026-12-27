@@ -68,7 +68,13 @@ const Sidebar = () => {
     <aside className="w-64 bg-slate-900 text-slate-300 flex flex-col justify-between min-h-screen shrink-0 border-r border-slate-800 shadow-xl">
       <div>
         <div className="p-4 border-b border-slate-800">
-          <GoldLogo className="w-9 h-9" showText={true} textClass="text-[#c59218]" />
+          <GoldLogo
+            className="w-9 h-9"
+            showText={true}
+            textClass="text-[#c59218]"
+            titleClass="text-sm tracking-[0.06em]"
+            subtitleClass="text-[10px] tracking-[0.2em]"
+          />
         </div>
 
         {/* User Role Badge Info */}
